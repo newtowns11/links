@@ -5,8 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.maric.blacktest",
       "sha256_cert_fingerprints": [
-        "AA:BB:CC:...:PLAY_APP_SIGNING_KEY",
-        "DD:EE:FF:...:EAS_UPLOAD_KEY"
+        "A9:5B:42:4B:DD:07:98:5C:C6:93:09:4B:03:94:67:9E:3E:18:76:AD:5D:E7:BB:7F:93:37:9B:CC:FB:88:C1:A0",
+        "PASTE_EAS_FINGERPRINT_HERE"
       ]
     }
   }
