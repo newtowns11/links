@@ -1,1 +1,3 @@
-
+{
+  "rewrites": [{ "source": "/s/:code", "destination": "/s.html" }]
+}
