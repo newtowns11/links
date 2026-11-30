@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.yourco.yourapp",
+      "package_name": "com.maric.blacktest",
       "sha256_cert_fingerprints": [
         "AA:BB:CC:...:PLAY_APP_SIGNING_KEY",
         "DD:EE:FF:...:EAS_UPLOAD_KEY"
