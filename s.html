@@ -1,1 +1,25 @@
 
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open practice set</title>
+  <style>
+    body { font-family: system-ui, sans-serif; text-align: center; padding: 48px 20px; }
+    a.btn { display: block; max-width: 280px; margin: 12px auto; padding: 14px;
+            border-radius: 12px; background: #007AFF; color: #fff; text-decoration: none; font-weight: 700; }
+    a.alt { background: #fff; color: #007AFF; border: 2px solid #007AFF; }
+  </style>
+</head>
+<body>
+  <h2>Practice set shared with you</h2>
+  <p>Open it in the app to start.</p>
+  <a class="btn" id="open" href="#">Open in app</a>
+  <a class="btn alt" href="https://play.google.com/store/apps/details?id=com.yourco.yourapp">Get the app</a>
+  <script>
+    var code = location.pathname.split('/').pop();
+    document.getElementById('open').href = 'yourapp://s/' + code;
+  </script>
+</body>
+</html>
